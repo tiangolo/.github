@@ -3,32 +3,20 @@
 <!--
 Please start with a GitHub Discussion.
 
-Once a team member asks you to open a PR, create it and link the discussion here.
+Only open a PR if a team member explicitly asks you to.
 
-Obvious typo fixes can be made in a PR without starting a discussion.
+Please report typos, grammar issues, broken links and other small docs improvements in GitHub Discussions, using the pinned docs thread if available.
+Please do not open a PR for these yourself.
 -->
 
-Discussion: <!-- Link to the GitHub Discussion -->
+- [ ] A team member explicitly asked me to open this PR.
+
+Discussion: <!-- Link to the comment asking you to open this PR -->
 
 ## Description
 
-<!-- Write the description of your PR here -->
+<!-- Describe your changes here -->
 
 ## AI Disclaimer
 
 <!-- If using AI, write here the prompt and model used -->
-
-<details>
-<summary>AI transcript</summary>
-
-<!-- Paste here the entire AI transcript -->
-
-</details>
-
-## Checklist
-
-- [ ] This PR is an obvious typo fix, or it links to a GitHub Discussion for the proposed code change.
-- [ ] I added tests for the change.
-- [ ] The new or updated tests fail on the main branch and pass on this PR.
-- [ ] Coverage stays at 100%.
-- [ ] The documentation explains the change if needed.
